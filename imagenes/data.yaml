@@ -1,0 +1,13 @@
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+nc: 3
+names: ['gato', 'humano', 'perro']
+
+roboflow:
+  workspace: adso
+  project: my-first-project-z9c3o
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/adso/my-first-project-z9c3o/dataset/5
